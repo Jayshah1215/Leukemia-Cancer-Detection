@@ -1,0 +1,8 @@
+flask
+werkzeug
+mysql-connector-python
+pandas
+numpy
+scikit-learn
+lightgbm
+openpyxl
