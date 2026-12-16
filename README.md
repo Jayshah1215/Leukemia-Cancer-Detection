@@ -2,7 +2,6 @@
 
 A Flask web app that lets doctors manage patients and predict leukemia type from Complete Blood Count (CBC) results, using a LightGBM model.
 
-Originally built by [ApexaJ](https://github.com/ApexaJ/Lukemia_Cancer_Detection).
 
 ## Features
 - Doctor registration and login
